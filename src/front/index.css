@@ -1,0 +1,399 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap');
+
+:root {
+    --worki-primary: #2563eb;
+    --worki-primary-dark: #1d4ed8;
+    --worki-primary-soft: #eff6ff;
+    --worki-violet: #4f46e5;
+    --worki-accent: #10b981;
+    --worki-accent-soft: #ecfdf5;
+    --worki-cta: #ec4899;
+    --worki-cta-dark: #db2777;
+    --worki-bg: #f8fafc;
+    --worki-surface: #ffffff;
+    --worki-text: #0f172a;
+    --worki-muted: #64748b;
+    --worki-border: #e2e8f0;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+    background-color: var(--worki-bg);
+    color: var(--worki-text);
+    -webkit-font-smoothing: antialiased;
+}
+
+h1, h2, h3, h4, h5, .worki-brand-text {
+    font-family: 'Plus Jakarta Sans', 'Inter', sans-serif;
+    letter-spacing: -0.025em;
+}
+
+/* Navbar */
+.worki-navbar {
+    background-color: rgba(255, 255, 255, 0.96);
+    backdrop-filter: blur(12px);
+    border-bottom: 1px solid var(--worki-border);
+}
+
+.worki-logo-mark {
+    width: 34px;
+    height: 34px;
+    border-radius: 10px;
+    background: linear-gradient(135deg, #2563eb 0%, #4f46e5 100%);
+    color: #ffffff;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    font-weight: 800;
+    font-size: 1.1rem;
+    box-shadow: 0 4px 12px rgba(37, 99, 235, 0.28);
+}
+
+.worki-avatar {
+    width: 32px;
+    height: 32px;
+    border-radius: 50%;
+    background-color: var(--worki-primary-soft);
+    color: var(--worki-primary);
+    font-weight: 700;
+    font-size: 0.85rem;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    border: 1px solid #bfdbfe;
+    overflow: hidden;
+}
+
+.worki-avatar img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* Secciones oscuras (Hero, Explorador y CTA Empresas) */
+.worki-dark-section {
+    background: radial-gradient(circle at 80% 20%, rgba(79, 70, 229, 0.45) 0%, rgba(15, 23, 42, 0) 50%),
+                radial-gradient(circle at 15% 80%, rgba(37, 99, 235, 0.35) 0%, rgba(15, 23, 42, 0) 55%),
+                linear-gradient(135deg, #0b1120 0%, #172554 55%, #1e1b4b 100%);
+    color: #ffffff;
+    position: relative;
+    overflow: hidden;
+}
+
+.worki-hero-title {
+    font-size: clamp(2.2rem, 4.5vw, 3.5rem);
+    font-weight: 800;
+    line-height: 1.08;
+}
+
+.worki-hero-highlight {
+    background: linear-gradient(90deg, #93c5fd 0%, #c4b5fd 60%, #f9a8d4 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+/* Buscador integrado del Hero */
+.worki-hero-search {
+    background-color: #ffffff;
+    border-radius: 1rem;
+    padding: 0.45rem;
+    box-shadow: 0 20px 40px rgba(2, 6, 23, 0.35);
+}
+
+.worki-hero-search input {
+    border: none;
+    outline: none;
+    box-shadow: none !important;
+    font-size: 0.95rem;
+    color: var(--worki-text);
+}
+
+.worki-quick-pill {
+    background-color: rgba(255, 255, 255, 0.1);
+    border: 1px solid rgba(255, 255, 255, 0.18);
+    color: #e2e8f0;
+    font-size: 0.8rem;
+    font-weight: 500;
+    padding: 0.35rem 0.85rem;
+    border-radius: 999px;
+    transition: all 0.18s ease;
+    cursor: pointer;
+}
+
+.worki-quick-pill:hover {
+    background-color: rgba(255, 255, 255, 0.22);
+    color: #ffffff;
+    transform: translateY(-1px);
+}
+
+/* Tarjeta flotante ilustrativa del Hero */
+.worki-preview-card {
+    background-color: #ffffff;
+    color: var(--worki-text);
+    border-radius: 1.25rem;
+    box-shadow: 0 25px 50px rgba(2, 6, 23, 0.45);
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    transform: rotate(-1.2deg);
+    transition: transform 0.25s ease;
+}
+
+.worki-preview-card:hover {
+    transform: rotate(0deg);
+}
+
+.worki-window-dot {
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    display: inline-block;
+}
+
+/* Etiqueta superior de sección */
+.worki-section-eyebrow {
+    font-size: 0.76rem;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--worki-primary);
+}
+
+/* Tarjetas de Empresas Contratando */
+.worki-company-card {
+    background-color: var(--worki-surface);
+    border: 1px solid var(--worki-border);
+    border-radius: 1rem;
+    overflow: hidden;
+    transition: transform 0.18s ease, box-shadow 0.18s ease, border-color 0.18s ease;
+}
+
+.worki-company-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 14px 28px rgba(15, 23, 42, 0.08);
+    border-color: #bfdbfe;
+}
+
+.worki-company-cover {
+    height: 76px;
+    background: linear-gradient(135deg, #1e3a8a 0%, #2563eb 60%, #4f46e5 100%);
+}
+
+.worki-company-logo-box {
+    width: 54px;
+    height: 54px;
+    border-radius: 14px;
+    background-color: #ffffff;
+    border: 2px solid #ffffff;
+    box-shadow: 0 6px 14px rgba(15, 23, 42, 0.12);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    font-weight: 800;
+    font-size: 1.25rem;
+    color: var(--worki-primary);
+    margin-top: -28px;
+    overflow: hidden;
+}
+
+.worki-company-logo-box img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* Tarjetas oscuras de exploración (Modalidad / Categoría) */
+.worki-glass-tile {
+    background-color: rgba(255, 255, 255, 0.07);
+    border: 1px solid rgba(255, 255, 255, 0.14);
+    border-radius: 1rem;
+    color: #ffffff;
+    transition: all 0.2s ease;
+    cursor: pointer;
+    text-align: left;
+}
+
+.worki-glass-tile:hover {
+    background-color: rgba(255, 255, 255, 0.14);
+    border-color: rgba(147, 197, 253, 0.55);
+    transform: translateY(-3px);
+}
+
+.worki-glass-icon {
+    width: 44px;
+    height: 44px;
+    border-radius: 12px;
+    background-color: rgba(255, 255, 255, 0.12);
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.2rem;
+}
+
+.worki-glass-count {
+    background-color: rgba(255, 255, 255, 0.14);
+    color: #e0e7ff;
+    font-size: 0.74rem;
+    font-weight: 700;
+    padding: 0.2rem 0.6rem;
+    border-radius: 999px;
+}
+
+/* Barra de filtros */
+.worki-filter-bar {
+    background-color: var(--worki-surface);
+    border: 1px solid var(--worki-border);
+    border-radius: 1rem;
+    box-shadow: 0 4px 20px rgba(15, 23, 42, 0.04);
+}
+
+/* Tarjetas de vacantes */
+.worki-job-card {
+    background-color: var(--worki-surface);
+    border: 1px solid var(--worki-border);
+    border-radius: 1rem;
+    transition: transform 0.18s ease, box-shadow 0.18s ease, border-color 0.18s ease;
+}
+
+.worki-job-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 14px 28px rgba(15, 23, 42, 0.08);
+    border-color: #bfdbfe;
+}
+
+.worki-company-icon {
+    width: 42px;
+    height: 42px;
+    border-radius: 12px;
+    background: linear-gradient(135deg, #eff6ff 0%, #e0e7ff 100%);
+    color: var(--worki-primary);
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    font-weight: 800;
+    font-size: 1.05rem;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    border: 1px solid #dbeafe;
+    overflow: hidden;
+}
+
+.worki-company-icon img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.worki-description-clamp {
+    display: -webkit-box;
+    -webkit-line-clamp: 3;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+    color: var(--worki-muted);
+    font-size: 0.9rem;
+    line-height: 1.55;
+}
+
+/* Píldoras suaves en tarjetas */
+.worki-meta-pill {
+    background-color: #f1f5f9;
+    color: #475569;
+    font-size: 0.74rem;
+    font-weight: 500;
+    padding: 0.28rem 0.65rem;
+    border-radius: 999px;
+    display: inline-flex;
+    align-items: center;
+    gap: 0.3rem;
+}
+
+.worki-badge-modality {
+    background-color: var(--worki-accent-soft);
+    color: #047857;
+    font-weight: 600;
+    font-size: 0.74rem;
+    padding: 0.3rem 0.7rem;
+    border-radius: 999px;
+}
+
+.worki-badge-noexp {
+    background-color: #eff6ff;
+    color: #1d4ed8;
+    font-weight: 600;
+    font-size: 0.74rem;
+    padding: 0.28rem 0.65rem;
+    border-radius: 999px;
+}
+
+.worki-badge-salary {
+    background-color: var(--worki-accent-soft);
+    color: #047857;
+    font-weight: 700;
+    font-size: 0.82rem;
+    padding: 0.3rem 0.7rem;
+    border-radius: 999px;
+}
+
+.worki-badge-questions {
+    background-color: #f3e8ff;
+    color: #6b21a8;
+    font-weight: 600;
+    font-size: 0.74rem;
+    padding: 0.28rem 0.65rem;
+    border-radius: 999px;
+}
+
+/* Botones */
+.btn-worki {
+    background: linear-gradient(135deg, #2563eb 0%, #4f46e5 100%);
+    border: none;
+    color: #ffffff;
+    font-weight: 600;
+    border-radius: 0.65rem;
+    transition: opacity 0.18s ease, transform 0.15s ease;
+}
+
+.btn-worki:hover {
+    opacity: 0.94;
+    color: #ffffff;
+}
+
+.btn-worki-accent {
+    background: linear-gradient(135deg, #ec4899 0%, #f43f5e 100%);
+    border: none;
+    color: #ffffff;
+    font-weight: 700;
+    border-radius: 0.75rem;
+}
+
+.btn-worki-accent:hover {
+    opacity: 0.93;
+    color: #ffffff;
+}
+
+.modal-content {
+    border: none;
+    border-radius: 1rem;
+    overflow: hidden;
+}
+
+/* Footer */
+.worki-footer {
+    background-color: var(--worki-surface);
+    border-top: 1px solid var(--worki-border);
+    color: var(--worki-muted);
+}
+
+.worki-footer a {
+    color: var(--worki-muted);
+    text-decoration: none;
+    transition: color 0.15s ease;
+}
+
+.worki-footer a:hover {
+    color: var(--worki-primary);
+}

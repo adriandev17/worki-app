@@ -9,6 +9,15 @@ import { Layout } from "./pages/Layout";
 import { Home } from "./pages/Home";
 import { Single } from "./pages/Single";
 import { Demo } from "./pages/Demo";
+import { Login } from "./pages/Login.jsx";
+import { Signup } from "./pages/Signup.jsx";
+import { CreateJob } from "./pages/CreateJob.jsx";
+import { CompanyDashboard } from "./pages/CompanyDashboard.jsx";
+import { StudentDashboard } from "./pages/StudentDashboard.jsx";
+import { Profile } from "./pages/Profile.jsx";
+import { JobDetail } from "./pages/JobDetail.jsx";
+import { CompanyProfile } from "./pages/CompanyProfile.jsx";
+
 
 export const router = createBrowserRouter(
     createRoutesFromElements(
@@ -25,6 +34,15 @@ export const router = createBrowserRouter(
         <Route path= "/" element={<Home />} />
         <Route path="/single/:theId" element={ <Single />} />  {/* Dynamic route for single items */}
         <Route path="/demo" element={<Demo />} />
+        <Route element={<Login/>} path="/login" />
+        <Route element={<Signup/>} path="/signup" />
+        <Route element={<CreateJob/>} path="/create-job" />
+        <Route element={<CompanyDashboard />} path="/company-dashboard" />
+        <Route path="/student-dashboard" element={<StudentDashboard />} />
+        <Route path="/profile" element={<Profile />} />
+        <Route path="/jobs/:id" element={<JobDetail />} />
+        <Route path="/company/:id" element={<CompanyProfile />} />
+
       </Route>
     )
 );
